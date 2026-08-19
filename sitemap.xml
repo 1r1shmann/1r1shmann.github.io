@@ -36,4 +36,10 @@
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
+    <!-- LotoBox -->
+    <url>
+        <loc>https://1r1shmann.github.io/LotoBox</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
 </urlset>
